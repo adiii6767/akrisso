@@ -1,0 +1,29 @@
+<header class="glass header">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;">
+    <div style="display:flex;align-items:center;gap:12px">
+      <a class="logo" (click)="onNav('home')" aria-label="Akrisso home">Akrisso</a>
+      <span class="muted" style="font-size:0.85rem;color:var(--muted)">AI Insights</span>
+    </div>
+
+    <nav class="nav-links" aria-label="Main">
+      <a (click)="onNav('home')">Home</a>
+      <a (click)="onNav('about')">About</a>
+      <a (click)="onNav('services')">Services</a>
+      <a (click)="onNav('contact')">Contact</a>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:12px">
+      <button class="btn btn-outline" (click)="onNav('contact')">Get in touch</button>
+      <button class="hamburger btn" aria-label="Open menu" (click)="menuOpen = !menuOpen">☰</button>
+    </div>
+  </div>
+
+  <div *ngIf="menuOpen" class="container mobile-menu" style="margin-top:8px;">
+    <nav style="display:flex;flex-direction:column;gap:8px;padding:12px 0;">
+      <a (click)="onNav('home')">Home</a>
+      <a (click)="onNav('about')">About</a>
+      <a (click)="onNav('services')">Services</a>
+      <a (click)="onNav('contact')">Contact</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,14 @@
+<section class="services">
+  <h2 class="section-title">Services</h2>
+  <div class="grid">
+    <div class="card" *ngFor="let s of list" style="padding:0;overflow:hidden;">
+      <div style="position:relative">
+        <img src="{{s.img}}" alt="{{s.title}}" style="width:100%;height:180px;object-fit:cover;display:block;">
+        <div style="position:absolute;left:12px;bottom:12px;color:white;font-weight:700;background:linear-gradient(90deg,rgba(0,0,0,0.45),rgba(0,0,0,0.15));padding:8px 12px;border-radius:8px;">
+          {{ s.title }}
+        </div>
+      </div>
+      <div style="padding:14px;color:var(--muted)">Custom implementation, monitoring and scaling support for your projects.</div>
+    </div>
+  </div>
+</section>

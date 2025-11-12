@@ -1,0 +1,22 @@
+<section class="contact">
+  <h2 class="section-title">Contact Sales</h2>
+  <div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:18px">
+    <div class="glass card">
+      <form (ngSubmit)="submit()">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <input class="input" name="name" [(ngModel)]="name" placeholder="Full name" required />
+          <input class="input" name="company" [(ngModel)]="company" placeholder="Company" />
+          <input class="input" name="email" [(ngModel)]="email" placeholder="Email" required />
+          <input class="input" name="phone" [(ngModel)]="phone" placeholder="Phone" />
+        </div>
+        <textarea class="input" name="message" [(ngModel)]="message" placeholder="Message" rows="4" style="margin-top:12px"></textarea>
+
+        <div style="margin-top:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" (click)="submit()" [disabled]="loading">{{ loading ? 'Sending...' : 'Send Message' }}</button>
+          <div *ngIf="success" style="color:#a7f3d0">{{ success }}</div>
+          <div *ngIf="error" style="color:#ffd1d1">{{ error }}</div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

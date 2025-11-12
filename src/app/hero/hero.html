@@ -1,0 +1,23 @@
+<section class="hero-section" @fadeInUp>
+  <div class="container" style="display:grid;grid-template-columns:1fr;gap:20px;align-items:center;">
+    <div style="max-width:720px;margin:0 auto;text-align:center">
+      <h1 class="h1">Stay Ahead with AI Insights & Innovations</h1>
+      <p class="lead">Actionable intelligence, intelligent workflows, and creative breakthroughs — delivered to your inbox.</p>
+
+      <div style="margin-top:18px;display:flex;justify-content:center">
+        <div class="glass" style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:999px;">
+          <input class="input" [(ngModel)]="email" type="email" placeholder="your@company.com" aria-label="Email" />
+          <button class="btn btn-primary" (click)="subscribe()" [disabled]="loading">{{ loading ? 'Sending...' : 'Subscribe' }}</button>
+        </div>
+      </div>
+
+      <div *ngIf="subscribed" style="margin-top:12px;color:#a7f3d0">✅ Subscribed — check your inbox!</div>
+
+    </div>
+
+    <div class="hero-image" style="display:flex;justify-content:center">
+      <!-- placeholder tech/ai image from Unsplash -->
+      <img src="https://images.unsplash.com/photo-1542831371-d531d36971e6?w=1400&q=80&auto=format&fit=crop" alt="AI visual" style="max-width:520px;width:100%;border-radius:16px;box-shadow:0 18px 50px rgba(2,6,23,0.7)"/>
+    </div>
+  </div>
+</section>

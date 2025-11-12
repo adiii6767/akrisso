@@ -1,0 +1,4 @@
+.about{padding:18px 0}
+@media(min-width:900px){
+  .about .container{grid-template-columns:1fr 420px}
+}

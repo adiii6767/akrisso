@@ -1,0 +1,3 @@
+footer{padding:36px 0;background:transparent;color:var(--muted)}
+.footer-grid{display:grid;gap:18px}
+@media(min-width:768px){.footer-grid{grid-template-columns:1fr 1fr 1fr}}

@@ -1,0 +1,6 @@
+.hero-section{padding:56px 0;background:linear-gradient(180deg, rgba(102,126,234,0.12), rgba(118,75,162,0.08));border-radius:12px;margin-top:12px}
+.hero-image img{border:1px solid rgba(255,255,255,0.04)}
+.input{background:transparent;border:none;color:var(--text-light);outline:none;padding:8px 12px;width:220px}
+@media(min-width:900px){
+  .hero-section .container{grid-template-columns:1fr 520px}
+}
